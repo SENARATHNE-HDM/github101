@@ -6,3 +6,4 @@ This repository is used for practicing Git workflows, branching strategies, Pull
 - Branch creation and Pull Request merges
 - Issue tracking and triage
 - Co-authored commits
+- Branch protection rules and pull request workflows
